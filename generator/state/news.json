@@ -1,6 +1,196 @@
 {
  "items": [
   {
+   "date": "2026-11-30",
+   "time": "17:16",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：黑龙江龙新PMMA装置停车 重启时间未定",
+   "url": "https://www.100ppi.com/news/detail-20261130-6566232.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [
+    "检修"
+   ],
+   "summary": "11月30日，黑龙江龙新产能为2万吨/年的PMMA装置停车，具体开启时间未确定。PriceSeek评析PMMA，多空评分：1黑龙江龙新2万吨/年PMMA装置于11月30日停车，重启时间尚未确定"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:25",
+   "tag": "企业报价",
+   "title": "生意社：11月30日万华化学PMMA装置正常运行",
+   "url": "https://www.100ppi.com/news/detail-20261130-6566185.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "11月30日，万华化学16万吨/年PMMA装置正常运行，目前PMMA主流价格在14000-16200元，整体市场供需平衡，价格大稳小动。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:24",
+   "tag": "企业报价",
+   "title": "生意社：11月30日华南PMMA市场持稳运行为主",
+   "url": "https://www.100ppi.com/news/detail-20261130-6566184.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "11月30日，华南PMMA粒子市场清淡，镇江奇美CM211市场价格在14800-16000元/吨，整体市场供需平衡，价格大稳小动。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:24",
+   "tag": "企业报价",
+   "title": "生意社：11月30日华东PMMA市场持稳运行为主",
+   "url": "https://www.100ppi.com/news/detail-20261130-6566183.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "11月30日，华东地区PMMA粒子主流商谈价格参考13800-15800元/吨，整体市场供需平衡，价格大稳小动。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:24",
+   "tag": "企业报价",
+   "title": "生意社：11月30日黑龙江龙新PMMA装置检修",
+   "url": "https://www.100ppi.com/news/detail-20261130-6566181.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [
+    "检修"
+   ],
+   "summary": "11月30日，黑龙江龙新产能为2万吨/年的PMMA装置停车，具体开启时间未确定。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:31",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：宁波台塑EVA出厂价格下调",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560503.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日宁波台塑EVA本周出厂价格下调：7350M挂牌报12000元/吨，下调300元/吨。PriceSeek评析EVA，多空评分：-1宁波台塑为国内EVA核心生产企业之一"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:31",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：11月30日江苏虹景EVA出厂价下调",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560502.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日江苏虹景EVA本周出厂价格调整：V5120J价格10000元/吨，下调500元/吨。PriceSeek评析EVA，多空评分：-1现货方面"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:30",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：11月30日江苏斯尔邦下调EVA出厂价",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560501.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日江苏斯尔邦EVA本周出厂价格调整：UE2806价格10500元/吨，下调500元/吨。PriceSeek评析EVA，多空评分：-1江苏斯尔邦作为国内EVA核心生产企业"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:25",
+   "tag": "大厂调价",
+   "title": "生意社：11月30日江苏斯尔邦EVA出厂价格动态",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560498.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日江苏斯尔邦EVA本周出厂价格调整：UE2806价格10500元/吨，下调500元/吨。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:23",
+   "tag": "大厂调价",
+   "title": "生意社：11月30日江苏虹景EVA出厂价格动态",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560497.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日江苏虹景EVA本周出厂价格调整：V5120J价格10000元/吨，下调500元/吨。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:22",
+   "tag": "大厂调价",
+   "title": "生意社：11月30日宁波台塑EVA出厂价格调整",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560496.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "11月30日宁波台塑EVA本周出厂价格下调：7350M挂牌报12000元/吨，下调300元/吨。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "11:18",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：2026年10月我国EVA进口量同比大幅下滑",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560489.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [
+    "进出口"
+   ],
+   "summary": "据海关数据，2026年10月我国EVA当月进口量3.48万吨，同比降40.21%；2026年1-10月累计进口量40.59万吨，同比降32.02%。"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "11:16",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：2026年1-10月我国EVA出口大幅增长",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560487.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-11-30",
+   "time": "11:08",
+   "tag": "进出口",
+   "title": "2026年10月中国EVA出口量4.58万吨",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560485.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [
+    "进出口"
+   ],
+   "summary": ""
+  },
+  {
+   "date": "2026-11-30",
+   "time": "11:07",
+   "tag": "进出口",
+   "title": "2026年10月中国EVA进口量3.48万吨",
+   "url": "https://www.100ppi.com/news/detail-20261130-6560483.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [
+    "进出口"
+   ],
+   "summary": ""
+  },
+  {
    "date": "2026-11-27",
    "time": "19:03",
    "tag": "市场行情",
@@ -438,7 +628,7 @@
    "cats": [
     "产能"
    ],
-   "summary": "塞拉尼斯南京工厂LCP扩建产能正式投产，旨在应对AI基础设施投资加速带来的高性能材料需求，服务消费电子、汽车、医疗等高端领域。新增本地聚合与改性能力，配合美国基地形成双区域供应模式，缩短交付周期、提升供应"
+   "summary": ""
   },
   {
    "date": "2026-11-23",
@@ -706,7 +896,7 @@
    "cats": [
     "政策"
    ],
-   "summary": "美国Anagram与Betallic两家塑料气球制造商向商务部及国际贸易委员会提交申诉，要求对中国进口塑料气球征收反倾销与反补贴税，指控倾销幅度最高达276.01%。"
+   "summary": ""
   },
   {
    "date": "2026-11-20",
@@ -718,7 +908,7 @@
     "hdpe"
    ],
    "cats": [],
-   "summary": "十月美国混色再生HDPE市场分化，原料供应收紧但下游颗粒价格未同步受益，混色消费后颗粒均价环比持平，十一月已现下行迹象。需求疲软是核心制约，买家采购保守。新料价格走弱削弱再生料替代优势，短期市场或延续窄幅"
+   "summary": ""
   },
   {
    "date": "2026-11-20",
@@ -730,7 +920,7 @@
     "pp"
    ],
    "cats": [],
-   "summary": "PureCycle与WM签署聚丙烯供应协议，WM预计每年供应近2500万磅废旧PP，较此前合作明显提升。PureCycle以溶解提纯技术生产近原生品质再生树脂。"
+   "summary": ""
   },
   {
    "date": "2026-11-18",
@@ -742,7 +932,7 @@
     "pvc"
    ],
    "cats": [],
-   "summary": "美国塑料管协会2026年设立“50年PVC水管奖”，表彰美加率先使用PVC供水干管且运行超半个世纪的公用事业机构。截至当年，已有美加18个州省的30家机构获认证，最早可追溯至1958年加拿大韦兰市。"
+   "summary": ""
   }
  ]
 }
