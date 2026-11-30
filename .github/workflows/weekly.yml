@@ -3,6 +3,7 @@ name: pla365-weekly-draft
 on:
   schedule:
     - cron: "0 1 * * 1"   # Monday 09:00 Asia/Shanghai
+    - cron: "30 1 * * 1"  # Monday 09:30 Asia/Shanghai — backup if the 09:00 run never triggers (missed 2026-11-23)
   workflow_dispatch:
 
 permissions:
