@@ -1,6 +1,373 @@
 {
  "items": [
   {
+   "date": "2026-12-01",
+   "time": "15:19",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：12月1日华东LLDPE现货报价上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6571567.html",
+   "varieties": [
+    "lldpe"
+   ],
+   "cats": [],
+   "summary": "12月1日，山东万华化学，华东地区LLDPE7042报9800元/吨，上涨200元/吨。PriceSeek评析LLDPE，多空评分：112月1日山东万华化学华东地区LLDPE7042报价上调200元/吨至9800元/吨"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:18",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：12月1日华东LDPE报价上调300元/吨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6571566.html",
+   "varieties": [
+    "ldpe"
+   ],
+   "cats": [
+    "涨价"
+   ],
+   "summary": "12月1日，山东万华化学，华东地区LDPE2420D报11915元/吨，上涨300元/吨。PriceSeek评析LDPE"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:04",
+   "tag": "企业动态",
+   "title": "生意社：12月1日万华化学华东东地区LDPE上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6571553.html",
+   "varieties": [
+    "ldpe"
+   ],
+   "cats": [],
+   "summary": "12月1日，山东万华化学，华东地区LDPE2420D报11915元/吨，上涨300元/吨。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:02",
+   "tag": "企业动态",
+   "title": "生意社：12月1日万华化学华东地区HDPE上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6571548.html",
+   "varieties": [
+    "hdpe"
+   ],
+   "cats": [],
+   "summary": "12月1日，山东万华化学，华东地区HDPE7000F报10450元/吨，上涨100元/吨。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:01",
+   "tag": "企业动态",
+   "title": "生意社：12月1日万华化学华东地区LLDPE上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6571543.html",
+   "varieties": [
+    "lldpe"
+   ],
+   "cats": [],
+   "summary": "12月1日，山东万华化学，华东地区LLDPE7042报9800元/吨，上涨200元/吨。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:31",
+   "tag": "市场行情",
+   "title": "PriceSeek重点提醒：中石化2026年11月己内酰胺结算价大跌",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567086.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": "近日，中石化对外发布己内酰胺2026年11月份月度结算价为12399元/吨(液体优等品，六个月承兑自提)，比上月月结价大跌2134元/吨。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:31",
+   "tag": "装置动态",
+   "title": "生意社：12月1日安徽昊源PA66报价稳定",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567085.html",
+   "varieties": [
+    "pa66"
+   ],
+   "cats": [],
+   "summary": "近期安徽昊源化工集团有限公司PA66切片主力品种AHY4800报价17500元/吨，与上周报价持平，现货实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:31",
+   "tag": "装置动态",
+   "title": "生意社：12月1日浙江华峰PA66报价稳定",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567084.html",
+   "varieties": [
+    "pa66"
+   ],
+   "cats": [],
+   "summary": "近日浙江华峰集团有限公司PA66切片主力品种EP158报价18500元/吨，与上周报价持平，实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:30",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：岳阳巴陵石化PA6切片报价上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567083.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": "近日岳阳巴陵石化化工化纤有限公司PA6常规纺丝级有光切片YH800报13800元/吨（现金短送），较上周上涨300元/吨，实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:30",
+   "tag": "装置动态",
+   "title": "生意社：12月1日神马股份PA66价格稳定",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567082.html",
+   "varieties": [
+    "pa66"
+   ],
+   "cats": [],
+   "summary": "近期神马实业股份有限公司PA66切片主力品种EPR27报价18800元/吨，与上周报价持平，现货实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:30",
+   "tag": "装置动态",
+   "title": "生意社：12月1日鲁西集团PA6报价稳定",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567081.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": "近日鲁西集团股份有限公司PA6常规纺有光切片报价12600元/吨（现汇出厂），与上周报价持平，实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:29",
+   "tag": "装置动态",
+   "title": "生意社：12月1日巴陵化纤PA6报价上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567080.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": "近日岳阳巴陵石化化工化纤有限公司PA6常规纺丝级有光切片YH800报13800元/吨（现金短送），较上周上涨300元/吨，实单商谈。"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:28",
+   "tag": "装置动态",
+   "title": "生意社：12月1日海阳科技PA6报价上涨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567079.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:26",
+   "tag": "大厂调价",
+   "title": "中石化己内酰胺11月月结价12399元/吨",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567078.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:19",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：连云港石化PS装置停机 开车推迟至12月上旬",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567063.html",
+   "varieties": [
+    "ps"
+   ],
+   "cats": [
+    "产能"
+   ],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:58",
+   "tag": "装置动态",
+   "title": "生意社：12月1日连云港石化PS装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567047.html",
+   "varieties": [
+    "ps"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:57",
+   "tag": "装置动态",
+   "title": "生意社：12月1日上海赛科PS装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567046.html",
+   "varieties": [
+    "ps"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:56",
+   "tag": "装置动态",
+   "title": "生意社：12月1日大庆石化ABS装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567044.html",
+   "varieties": [
+    "abs"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:55",
+   "tag": "装置动态",
+   "title": "生意社：12月1日镇海炼化PP装置动",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567041.html",
+   "varieties": [
+    "pp"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:52",
+   "tag": "装置动态",
+   "title": "生意社：12月1日中沙天津PP装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567040.html",
+   "varieties": [
+    "pp"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:51",
+   "tag": "装置动态",
+   "title": "生意社：12月1日荆门石化PP装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567039.html",
+   "varieties": [
+    "pp"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:49",
+   "tag": "装置动态",
+   "title": "生意社：12月1日广州石化PP装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567037.html",
+   "varieties": [
+    "pp"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:45",
+   "tag": "装置动态",
+   "title": "生意社：12月1日鲁西化工PC装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567034.html",
+   "varieties": [
+    "pc"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:43",
+   "tag": "装置动态",
+   "title": "生意社：12月1日天津大沽ABS装置动态",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567033.html",
+   "varieties": [
+    "abs"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:37",
+   "tag": "海外企业",
+   "title": "Carbios与万凯新材终止中国PET化学回收合资项目",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567032.html",
+   "varieties": [
+    "pet"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:36",
+   "tag": "海外企业",
+   "title": "巴斯大学获200万欧元资助，推动PMMA解聚技术研究迈向产业化",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567031.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:32",
+   "tag": "海外企业",
+   "title": "Sumeet拟扩建印度水瓶级PET切片产能，瞄准50%进口缺口",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567026.html",
+   "varieties": [
+    "pet"
+   ],
+   "cats": [
+    "产能"
+   ],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:31",
+   "tag": "数据统计",
+   "title": "墨西哥加速崛起为全球再生塑料新力量，PET回收率64%领跑美洲",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567024.html",
+   "varieties": [
+    "pet"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:27",
+   "tag": "市场行情",
+   "title": "全球塑料产能过剩加剧 美国拟加征新关税应对冲击",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567018.html",
+   "varieties": [],
+   "cats": [
+    "政策",
+    "产能"
+   ],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:25",
+   "tag": "海外企业",
+   "title": "新东家注资赋能 PTI押注聚丙烯新品与新市场扩张",
+   "url": "https://www.100ppi.com/news/detail-20261201-6567015.html",
+   "varieties": [
+    "pp"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
    "date": "2026-11-30",
    "time": "17:16",
    "tag": "市场行情",
