@@ -1,6 +1,189 @@
 {
  "items": [
   {
+   "date": "2026-12-04",
+   "time": "10:17",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：本周期国内聚乙烯检修损失量环比增加",
+   "url": "https://www.100ppi.com/news/detail-20261204-6584974.html",
+   "varieties": [],
+   "cats": [
+    "检修"
+   ],
+   "summary": "本周期（11月27日-12月3日），国内聚乙烯装置检修损失量约18.23万吨，较上周同期增加2.64万吨。PriceSeek评析LLDPE"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:54",
+   "tag": "海外企业",
+   "title": "Westlake CEO提出整合PVC产能、降低出口依赖以应对2027年挑战",
+   "url": "https://www.100ppi.com/news/detail-20261204-6584966.html",
+   "varieties": [
+    "pvc"
+   ],
+   "cats": [
+    "产能"
+   ],
+   "summary": "WestlakeCEOGilson表示，面对2027年可能再度艰难的市场，公司将整合PVC产能、建设更大规模基地以降本增效，并降低出口依赖、聚焦本土及区域市场，增强抗周期能力。"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:54",
+   "tag": "海外企业",
+   "title": "Rising Star Pipe and Fittings扩建加州莫德斯托PVC管材工厂，并规划德州新厂",
+   "url": "https://www.100ppi.com/news/detail-20261204-6584964.html",
+   "varieties": [
+    "pvc"
+   ],
+   "cats": [],
+   "summary": "RisingStarPipeandFittings迁入加州莫德斯托9.86万平方英尺新厂，扩大PVC管材产能，并计划未来新增四座美国工厂，下一站德州预计2027年落地，受基建需求与“购买美国货”政策推动。"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:52",
+   "tag": "海外企业",
+   "title": "Miter Brands调整Milgard乙烯基门窗产能布局",
+   "url": "https://www.100ppi.com/news/detail-20261204-6584960.html",
+   "varieties": [],
+   "cats": [
+    "产能"
+   ],
+   "summary": "MiterBrands将Milgard乙烯基门窗生产从华盛顿州迁至俄勒冈州和加州，裁撤131个岗位，但保留华盛顿州PVC型材挤出业务，以优化布局、降本增效并稳定供应链。"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:48",
+   "tag": "企业动态",
+   "title": "宝绿特平湖工厂实现PET托盘“托盘到托盘”闭环回收",
+   "url": "https://www.100ppi.com/news/detail-20261204-6584955.html",
+   "varieties": [
+    "pet"
+   ],
+   "cats": [],
+   "summary": "宝绿特从台湾起步、扎根浙江平湖，其Suplas工厂成为中国首座“托盘到托盘”闭环回收PET设施，年处理2.8万吨废托盘，产出食品级再生片材。企业正拓展托盘、聚烯烃等复杂废物流，并加快印度等海外布局。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:43",
+   "tag": "企业报价",
+   "title": "生意社：12月3日华南PMMA市场持稳运行为主",
+   "url": "https://www.100ppi.com/news/detail-20261203-6584168.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "12月3日，华南PMMA粒子市场清淡，镇江奇美CM211市场价格在14800-16000元/吨，整体市场供需平衡，价格大稳小动。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:43",
+   "tag": "企业报价",
+   "title": "生意社：12月3日华东PMMA市场持稳运行为主",
+   "url": "https://www.100ppi.com/news/detail-20261203-6584167.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "12月3日，华东地区PMMA粒子主流商谈价格参考13600-15800元/吨，整体市场供需平衡，价格大稳小动。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:43",
+   "tag": "企业报价",
+   "title": "生意社：12月3日黑龙江龙新PMMA市场持稳运行为主",
+   "url": "https://www.100ppi.com/news/detail-20261203-6584166.html",
+   "varieties": [
+    "pmma"
+   ],
+   "cats": [],
+   "summary": "12月3日，黑龙江龙新产能为2万吨/年的PMMA装置停车，具体开启时间未定。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:18",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：台华新材布局低空经济 拓展锦纶高端应用",
+   "url": "https://www.100ppi.com/news/detail-20261203-6584104.html",
+   "varieties": [
+    "pa6"
+   ],
+   "cats": [],
+   "summary": "近日，台华新材与常州市小域智能科技战略合作投资签约仪式在常州举行。台华新材取得小域智能10%股权，双方达成深度战略合作，标志锦纶龙头正式布局低空经济产业链，拓展尼龙高端装备应用场景。台华新材拥有聚合、纺"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:45",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：宁夏宝丰下调EVA出厂价格",
+   "url": "https://www.100ppi.com/news/detail-20261203-6583981.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "12月3日宁夏宝丰EVA本周出厂价格调整：1803C报9900元/吨，下调100元/吨。PriceSeek评析EVA，多空评分：-1宁夏宝丰本周下调EVA（1803C）出厂价格100元/吨至9900元/吨"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:38",
+   "tag": "市场行情",
+   "title": "生意社：12月3日上海地区EVA市场行情窄幅整理",
+   "url": "https://www.100ppi.com/news/detail-20261203-6583979.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [
+    "行情"
+   ],
+   "summary": "12月3日上海地区EVA市场行情窄幅整理，国际原油价格高位震荡，下游观望为主，商家报盘稳中整理。目前宁波台塑7470M市场主流报10800~11000元/吨。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:35",
+   "tag": "大厂调价",
+   "title": "生意社：12月3日宁夏宝丰EVA出厂价格下调",
+   "url": "https://www.100ppi.com/news/detail-20261203-6583977.html",
+   "varieties": [
+    "eva"
+   ],
+   "cats": [],
+   "summary": "12月3日宁夏宝丰EVA本周出厂价格调整：1803C报9900元/吨，下调100元/吨。"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:24",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：国内PE社会库存环比微增同比大降",
+   "url": "https://www.100ppi.com/news/detail-20261203-6583956.html",
+   "varieties": [],
+   "cats": [],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:39",
+   "tag": "海外企业",
+   "title": "陶氏CEO看好年底前聚乙烯再涨价 预计十年末迎市场全面复苏",
+   "url": "https://www.100ppi.com/news/detail-20261203-6578490.html",
+   "varieties": [],
+   "cats": [
+    "涨价"
+   ],
+   "summary": ""
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:33",
+   "tag": "海外企业",
+   "title": "Epoch重启西班牙尼龙66工厂 酶法回收产线蓄势待发",
+   "url": "https://www.100ppi.com/news/detail-20261203-6578483.html",
+   "varieties": [
+    "pa66",
+    "pa6"
+   ],
+   "cats": [],
+   "summary": ""
+  },
+  {
    "date": "2026-12-02",
    "time": "16:31",
    "tag": "市场行情",
