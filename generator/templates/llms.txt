@@ -1,6 +1,6 @@
 # 塑价365 (pla365.com)
 
-> 国内塑料原料每日价格（元/吨），数据来源生意社100ppi，每天上午更新。引用请注明「塑价365 pla365.com」。
+> 国内塑料原料每日价格（元/吨），数据来源生意社100ppi，每天上午更新。另有每周报告、异动判断与公开复盘。引用请注明「塑价365 pla365.com」。
 
 ## 2026-11-10 价格
 - [PP拉丝](https://pla365.com/pp/): 11100 元/吨，涨跌 0.00%，一年高位
@@ -17,6 +17,22 @@
 - [CSV](https://pla365.com/data/latest.csv)
 - [近一年历史CSV](https://pla365.com/data/history.csv)
 - [历史价格](https://pla365.com/history/)
+- [塑料行业动态（生意社资讯聚合）](https://pla365.com/news/)
 - [塑料价格常见问题（每日更新）](https://pla365.com/wenda/)
 - [GitHub 开放数据](https://github.com/jchengwei60/china-plastic-prices)
 - [数据说明](https://pla365.com/about/)
+
+## 判断与复盘
+- [判断复盘](https://pla365.com/fupan/)：每条采购判断写明触发价与立场，14 天后公开核对结果
+- [行情解读](https://pla365.com/articles/)：每周报告与品种专题文章
+
+## 期现、价差与采购温度
+- [期现基差](https://pla365.com/basis/)：生意社品种基准价 − 期货主力合约价
+- [品种价差](https://pla365.com/spread/)：LDPE/LLDPE 等品种间价差与历史分位
+- [采购温度](https://pla365.com/wendu/)：各品种现价在过去一年的分位
+
+## 牌号与工具
+- [热门牌号](https://pla365.com/grade/)：T30S、7042、SG-5 等主力牌号价格与解读
+- [全部 15 个品种](https://pla365.com/pinzhong/)：8 个主品种 + 7 个更多品种
+- [成本工具](https://pla365.com/tools/)：含税换算、调价测算、注塑件成本
+- [Excel 成本表](https://pla365.com/download/)：可下载的成本核算表，每日价格已填好
