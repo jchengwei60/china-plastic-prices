@@ -4,40 +4,77 @@
   {
    "slug": "pp",
    "name": "PP拉丝",
-   "price": 10183.33,
-   "chg": "0.33%",
-   "updated": "12-09 16:00",
-   "avg3m": 10398.2,
+   "price": 10516.67,
+   "chg": "0.00%",
+   "updated": "12-09 10:00",
+   "avg3m": 10405.9,
    "hi3m": 11700.0,
    "lo3m": 9400.0,
    "pos1y": "中高位",
    "pos2y": "中高位",
-   "spot": [],
+   "spot": [
+    {
+     "grade": "T30S",
+     "maker": "镇海炼化",
+     "region": "浙江省",
+     "price": 11300.0,
+     "time": "2026-12-09 10:00"
+    },
+    {
+     "grade": "L5E89",
+     "maker": "抚顺石化",
+     "region": "山东省",
+     "price": 10516.67,
+     "time": "2026-12-09 10:00"
+    },
+    {
+     "grade": "L5E89",
+     "maker": "中煤",
+     "region": "浙江省",
+     "price": 10350.0,
+     "time": "2026-12-09 10:00"
+    }
+   ],
    "source": "https://www.100ppi.com/rawmex/detail-718.html"
   },
   {
    "slug": "lldpe",
    "name": "LLDPE",
-   "price": 9508.33,
-   "chg": "-2.65%",
-   "updated": "12-09 16:00",
-   "avg3m": 9618.41,
+   "price": 9625.0,
+   "chg": "0.00%",
+   "updated": "12-09 10:00",
+   "avg3m": 9618.13,
    "hi3m": 10416.67,
    "lo3m": 8753.33,
-   "pos1y": "中高位",
-   "pos2y": "中高位",
-   "spot": [],
+   "pos1y": "高位",
+   "pos2y": "高位",
+   "spot": [
+    {
+     "grade": "7042",
+     "maker": "吉化",
+     "region": "华东",
+     "price": 9750.0,
+     "time": "2026-12-09 10:00"
+    },
+    {
+     "grade": "7042",
+     "maker": "大庆",
+     "region": "山东省",
+     "price": 9500.0,
+     "time": "2026-12-09 10:00"
+    }
+   ],
    "source": "https://www.100ppi.com/rawmex/detail-435.html"
   },
   {
    "slug": "hdpe",
    "name": "HDPE",
-   "price": 9837.5,
-   "chg": "-1.87%",
-   "updated": "12-09 16:20",
-   "avg3m": 10711.4,
+   "price": 10012.5,
+   "chg": "-0.12%",
+   "updated": "12-08 16:20",
+   "avg3m": 10720.97,
    "hi3m": 11400.0,
-   "lo3m": 9837.5,
+   "lo3m": 10012.5,
    "pos1y": "中高位",
    "pos2y": "中高位",
    "spot": [],
@@ -46,10 +83,10 @@
   {
    "slug": "ldpe",
    "name": "LDPE",
-   "price": 10866.67,
-   "chg": "-1.81%",
-   "updated": "12-09 16:20",
-   "avg3m": 11992.67,
+   "price": 11066.67,
+   "chg": "-0.75%",
+   "updated": "12-08 16:20",
+   "avg3m": 12005.19,
    "hi3m": 12966.67,
    "lo3m": 10366.67,
    "pos1y": "中位",
@@ -60,29 +97,52 @@
   {
    "slug": "pvc",
    "name": "PVC SG-5",
-   "price": 5033.0,
-   "chg": "0.16%",
-   "updated": "12-09 16:00",
-   "avg3m": 4921.84,
+   "price": 5050.0,
+   "chg": "0.30%",
+   "updated": "12-09 10:00",
+   "avg3m": 4922.13,
    "hi3m": 5275.0,
    "lo3m": 4650.0,
    "pos1y": "中位",
    "pos2y": "中位",
-   "spot": [],
+   "spot": [
+    {
+     "grade": "SG-5 优等品",
+     "maker": "信发",
+     "region": "华东",
+     "price": 5050.0,
+     "time": "2026-12-09 10:00"
+    },
+    {
+     "grade": "SG-5 优等品",
+     "maker": "鲁泰",
+     "region": "华东",
+     "price": 5050.0,
+     "time": "2026-12-09 10:00"
+    }
+   ],
    "source": "https://www.100ppi.com/rawmex/detail-107.html"
   },
   {
    "slug": "abs",
    "name": "ABS",
-   "price": 11750.0,
-   "chg": "-0.98%",
-   "updated": "12-09 16:00",
-   "avg3m": 11796.59,
+   "price": 11783.33,
+   "chg": "0.00%",
+   "updated": "12-09 10:00",
+   "avg3m": 11796.04,
    "hi3m": 13000.0,
    "lo3m": 10983.33,
    "pos1y": "中位",
    "pos2y": "中位",
-   "spot": [],
+   "spot": [
+    {
+     "grade": "0215A",
+     "maker": "吉林石化",
+     "region": "广东省",
+     "price": 11783.33,
+     "time": "2026-12-09 10:00"
+    }
+   ],
    "source": "https://www.100ppi.com/rawmex/detail-713.html"
   },
   {
@@ -90,8 +150,8 @@
    "name": "PS",
    "price": 11133.33,
    "chg": "0.60%",
-   "updated": "12-09 16:20",
-   "avg3m": 11509.71,
+   "updated": "12-08 16:20",
+   "avg3m": 11514.63,
    "hi3m": 12566.67,
    "lo3m": 10750.0,
    "pos1y": "中高位",
@@ -102,15 +162,30 @@
   {
    "slug": "pet",
    "name": "PET",
-   "price": 8547.08,
-   "chg": "0.74%",
-   "updated": "12-09 16:00",
-   "avg3m": 8628.21,
+   "price": 8501.25,
+   "chg": "0.34%",
+   "updated": "12-09 10:00",
+   "avg3m": 8627.57,
    "hi3m": 9046.67,
    "lo3m": 8188.25,
    "pos1y": "中高位",
    "pos2y": "中高位",
-   "spot": [],
+   "spot": [
+    {
+     "grade": "水瓶级",
+     "maker": "浙江万凯",
+     "region": "华东",
+     "price": 8500.0,
+     "time": "2026-12-09 10:00"
+    },
+    {
+     "grade": "水瓶级",
+     "maker": "三房巷",
+     "region": "华东",
+     "price": 8502.5,
+     "time": "2026-12-09 10:00"
+    }
+   ],
    "source": "https://www.100ppi.com/rawmex/detail-173.html"
   }
  ]
