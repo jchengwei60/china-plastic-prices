@@ -2,6 +2,16 @@
  "items": [
   {
    "date": "2026-12-28",
+   "time": "20:31",
+   "tag": "市场行情",
+   "title": "PriceSeek提醒：PE下游开工率下跌 聚乙烯现货承压",
+   "url": "https://www.100ppi.com/news/detail-20261228-6709046.html",
+   "varieties": [],
+   "cats": [],
+   "summary": "本周（2026年12月18日-12月24日）国内PE下游各行业整体开工率在39.03%，较上周下跌0.81%。PriceSeek评析LLDPE，多空评分：-1本周国内PE下游各行业整体开工率为39.03%"
+  },
+  {
+   "date": "2026-12-28",
    "time": "17:34",
    "tag": "市场行情",
    "title": "PriceSeek提醒：12月28日万华化学华东LDPE报价上调",
@@ -152,7 +162,7 @@
     "pc"
    ],
    "cats": [],
-   "summary": "漳州奇美PC装置产能共18万吨/年，当前单线运行。货源供应正常，主要供给核心客户，出货价格平稳，商家随行就市。"
+   "summary": ""
   },
   {
    "date": "2026-12-28",
@@ -1064,42 +1074,6 @@
    ],
    "cats": [],
    "summary": "12月15日，华南PMMA粒子市场清淡，镇江奇美CM211市场价格在14800-16000元/吨，整体市场供需平衡，价格大稳小动。"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:22",
-   "tag": "国际动态",
-   "title": "BioLogiQ专利技术使聚乙烯聚丙烯具备可降解性",
-   "url": "https://www.100ppi.com/news/detail-20261214-6636702.html",
-   "varieties": [
-    "pp"
-   ],
-   "cats": [],
-   "summary": ""
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:45",
-   "tag": "海外企业",
-   "title": "联邦法院裁定EPA在HDPE瓶氟化案件中“做得对”",
-   "url": "https://www.100ppi.com/news/detail-20261214-6630990.html",
-   "varieties": [
-    "hdpe"
-   ],
-   "cats": [],
-   "summary": ""
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:42",
-   "tag": "海外企业",
-   "title": "Cortizo投资8200万美元扩张欧洲PVC挤出业务，美国首厂聚焦铝材",
-   "url": "https://www.100ppi.com/news/detail-20261214-6630984.html",
-   "varieties": [
-    "pvc"
-   ],
-   "cats": [],
-   "summary": ""
   }
  ]
 }
